@@ -30,19 +30,19 @@ export default function Navbar() {
           {/* Logo */}
           <a href="/" className="flex items-center gap-2.5 group">
             <img
-              src="/logo.jpg"
-              alt="Perceptr"
+              src="/logo.webp"
+              alt="Zeroflake"
               className="w-8 h-8 rounded-lg object-cover"
             />
             <span className="text-white font-semibold text-lg tracking-tight group-hover:text-indigo-300 transition-colors">
-              Perceptr
+              Zeroflake
             </span>
           </a>
 
           {/* Desktop Right */}
           <div className="hidden md:flex items-center gap-4">
             <a
-              href="https://github.com/perceptr"
+              href="https://github.com/zeroflake"
               target="_blank"
               rel="noopener noreferrer"
               className="text-slate-500 hover:text-slate-300 transition-colors"
@@ -89,7 +89,7 @@ export default function Navbar() {
           <div className="px-4 py-4 flex flex-col gap-4">
             <div className="flex items-center gap-4">
               <a
-                href="https://github.com/perceptr"
+                href="https://github.com/zeroflake"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-slate-500 hover:text-slate-300 transition-colors"

@@ -8,7 +8,7 @@ const LEGAL = {
     sections: [
       {
         heading: 'Overview',
-        text: `Perceptr ("we", "us", "our") is committed to protecting your personal information. This Privacy Policy explains how we collect, use, disclose, and safeguard your data when you use Perceptr's AI-powered QA platform and this website.`,
+        text: `Zeroflake ("we", "us", "our") is committed to protecting your personal information. This Privacy Policy explains how we collect, use, disclose, and safeguard your data when you use Zeroflake's AI-powered QA platform and this website.`,
       },
       {
         heading: 'Information We Collect',
@@ -21,7 +21,7 @@ const LEGAL = {
       {
         heading: 'How We Use Your Information',
         text: `We use your information to:
-• Provide, operate, and improve the Perceptr platform
+• Provide, operate, and improve the Zeroflake platform
 • Generate and maintain AI-driven E2E tests based on Jira context and PR diffs
 • Send transactional emails, product updates, and security alerts
 • Comply with legal obligations and enforce our Terms of Service
@@ -36,15 +36,15 @@ const LEGAL = {
       },
       {
         heading: 'Data Retention',
-        text: `We retain your data for as long as your account is active or as needed to provide services. You may request deletion of your account and associated data at any time by contacting us at privacy@perceptr.io.`,
+        text: `We retain your data for as long as your account is active or as needed to provide services. You may request deletion of your account and associated data at any time by contacting us at privacy@zeroflake.io.`,
       },
       {
         heading: 'Your Rights',
-        text: `Depending on your jurisdiction, you may have the right to access, correct, delete, or port your personal data, and to object to or restrict certain processing. To exercise these rights, email privacy@perceptr.io.`,
+        text: `Depending on your jurisdiction, you may have the right to access, correct, delete, or port your personal data, and to object to or restrict certain processing. To exercise these rights, email privacy@zeroflake.io.`,
       },
       {
         heading: 'Security',
-        text: `We implement industry-standard security measures including encryption in transit (TLS 1.2+), encryption at rest (AES-256), SOC 2-aligned practices, and regular security reviews. No system is 100% secure; please contact security@perceptr.io to report vulnerabilities.`,
+        text: `We implement industry-standard security measures including encryption in transit (TLS 1.2+), encryption at rest (AES-256), SOC 2-aligned practices, and regular security reviews. No system is 100% secure; please contact security@zeroflake.io to report vulnerabilities.`,
       },
       {
         heading: 'Changes to This Policy',
@@ -52,7 +52,7 @@ const LEGAL = {
       },
       {
         heading: 'Contact',
-        text: `Perceptr, Inc. · privacy@perceptr.io`,
+        text: `Zeroflake, Inc. · privacy@zeroflake.io`,
       },
     ],
   },
@@ -62,15 +62,15 @@ const LEGAL = {
     sections: [
       {
         heading: 'Acceptance',
-        text: `By accessing or using Perceptr ("Service"), you agree to be bound by these Terms of Service. If you do not agree, do not use the Service.`,
+        text: `By accessing or using Zeroflake ("Service"), you agree to be bound by these Terms of Service. If you do not agree, do not use the Service.`,
       },
       {
         heading: 'Description of Service',
-        text: `Perceptr is an AI-powered QA platform that automatically generates, runs, and maintains Playwright end-to-end tests based on Jira acceptance criteria and pull request diffs. The Service integrates with your CI/CD pipeline and version control system.`,
+        text: `Zeroflake is an AI-powered QA platform that automatically generates, runs, and maintains Playwright end-to-end tests based on Jira acceptance criteria and pull request diffs. The Service integrates with your CI/CD pipeline and version control system.`,
       },
       {
         heading: 'Accounts',
-        text: `You must provide accurate information when creating an account. You are responsible for maintaining the confidentiality of your credentials and for all activity under your account. Notify us immediately at hello@perceptr.io if you suspect unauthorised access.`,
+        text: `You must provide accurate information when creating an account. You are responsible for maintaining the confidentiality of your credentials and for all activity under your account. Notify us immediately at hello@zeroflake.io if you suspect unauthorised access.`,
       },
       {
         heading: 'Acceptable Use',
@@ -83,11 +83,11 @@ const LEGAL = {
       },
       {
         heading: 'Intellectual Property',
-        text: `Perceptr retains all rights to the platform, models, and underlying technology. You retain ownership of your source code and Jira data. Generated test files produced by the Service for your repositories are yours to use, modify, and distribute.`,
+        text: `Zeroflake retains all rights to the platform, models, and underlying technology. You retain ownership of your source code and Jira data. Generated test files produced by the Service for your repositories are yours to use, modify, and distribute.`,
       },
       {
         heading: 'Pricing & Payment',
-        text: `Paid plans are billed monthly or annually. All fees are non-refundable except as required by law or stated in our refund policy. Perceptr reserves the right to change pricing with 30 days' notice.`,
+        text: `Paid plans are billed monthly or annually. All fees are non-refundable except as required by law or stated in our refund policy. Zeroflake reserves the right to change pricing with 30 days' notice.`,
       },
       {
         heading: 'Termination',
@@ -95,11 +95,11 @@ const LEGAL = {
       },
       {
         heading: 'Disclaimer of Warranties',
-        text: `The Service is provided "as is" without warranties of any kind. Perceptr does not guarantee that the Service will be error-free or that generated tests will catch all defects.`,
+        text: `The Service is provided "as is" without warranties of any kind. Zeroflake does not guarantee that the Service will be error-free or that generated tests will catch all defects.`,
       },
       {
         heading: 'Limitation of Liability',
-        text: `To the maximum extent permitted by law, Perceptr's aggregate liability to you shall not exceed the fees paid by you in the twelve months preceding the claim.`,
+        text: `To the maximum extent permitted by law, Zeroflake's aggregate liability to you shall not exceed the fees paid by you in the twelve months preceding the claim.`,
       },
       {
         heading: 'Governing Law',
@@ -107,7 +107,7 @@ const LEGAL = {
       },
       {
         heading: 'Contact',
-        text: `Perceptr, Inc. · hello@perceptr.io`,
+        text: `Zeroflake, Inc. · hello@zeroflake.io`,
       },
     ],
   },
@@ -137,11 +137,11 @@ Functional cookies — remember your preferences (e.g. theme, dismissed banners)
       },
       {
         heading: 'Updates',
-        text: `We may update this Cookie Policy as our practices change. Check back periodically or contact us at privacy@perceptr.io for the latest version.`,
+        text: `We may update this Cookie Policy as our practices change. Check back periodically or contact us at privacy@zeroflake.io for the latest version.`,
       },
       {
         heading: 'Contact',
-        text: `Perceptr, Inc. · privacy@perceptr.io`,
+        text: `Zeroflake, Inc. · privacy@zeroflake.io`,
       },
     ],
   },
@@ -240,10 +240,10 @@ function ContactModal({ onClose }) {
         <p className="text-sm text-slate-500 leading-relaxed">
           Coming soon. In the meantime, reach us at{' '}
           <a
-            href="mailto:hello@perceptr.io"
+            href="mailto:hello@zeroflake.io"
             className="text-indigo-400 hover:text-indigo-300 transition-colors"
           >
-            hello@perceptr.io
+            hello@zeroflake.io
           </a>
         </p>
       </div>
@@ -306,11 +306,11 @@ export default function Footer() {
             <div className="flex items-center gap-3">
               <a href="/" className="flex items-center gap-2 shrink-0">
                 <img
-                  src="/logo.jpg"
-                  alt="Perceptr"
+                  src="/logo.webp"
+                  alt="Zeroflake"
                   className="w-6 h-6 rounded-md object-cover"
                 />
-                <span className="text-white font-semibold text-sm tracking-tight">Perceptr</span>
+                <span className="text-white font-semibold text-sm tracking-tight">Zeroflake</span>
               </a>
               <span className="text-slate-800 text-xs">·</span>
               <p className="text-slate-600 text-xs font-mono leading-none">
@@ -346,7 +346,7 @@ export default function Footer() {
 
             {/* Left: copyright */}
             <p className="text-slate-600 text-xs font-mono whitespace-nowrap">
-              &copy; 2026 Perceptr. Built for engineers who ship.
+              &copy; 2026 Zeroflake. Built for engineers who ship.
             </p>
 
             {/* Right: status + social grouped */}
@@ -376,7 +376,7 @@ export default function Footer() {
               <span className="text-slate-800 text-xs">·</span>
               {/* Social icons */}
               <a
-                href="https://github.com/perceptr"
+                href="https://github.com/zeroflake"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-slate-600 hover:text-slate-400 transition-colors"
@@ -387,7 +387,7 @@ export default function Footer() {
                 </svg>
               </a>
               <a
-                href="https://twitter.com/perceptr_io"
+                href="https://twitter.com/zeroflake_io"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-slate-600 hover:text-slate-400 transition-colors"

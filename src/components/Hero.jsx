@@ -81,7 +81,7 @@ function LoomVideo() {
             frameBorder="0"
             allowFullScreen
             style={{ position: 'absolute', top: 0, left: 0, width: '100%', height: '100%' }}
-            title="Perceptr demo"
+            title="Zeroflake demo"
           />
         </div>
       </div>
@@ -120,10 +120,10 @@ export default function Hero() {
 
             <p className="text-lg sm:text-xl leading-relaxed max-w-xl">
               <span className="text-slate-400">
-                Perceptr lives in your CI/CD. It reads your Jira tickets, reviews PR diffs, and commits Playwright tests before anything hits main.{' '}
+                Zeroflake lives in your CI/CD. It reads your Jira tickets, reviews PR diffs, and commits Playwright tests before anything hits main.{' '}
               </span>
               <span className="text-slate-100">
-                Your team writes features. Perceptr ensures they don't break.
+                Your team writes features. Zeroflake ensures they don't break.
               </span>
             </p>
 

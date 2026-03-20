@@ -143,8 +143,8 @@ function PRCommentSnippet() {
     <div className="rounded-lg overflow-hidden text-xs mt-5" style={{ border: '1px solid rgba(255,255,255,0.08)', background: '#0d1117', fontFamily: 'Inter, sans-serif' }}>
       {/* Comment header */}
       <div className="flex items-center gap-2 px-3 py-2" style={{ background: '#161b22', borderBottom: '1px solid rgba(255,255,255,0.06)' }}>
-        <img src="/logo.jpg" alt="Perceptr" className="w-5 h-5 rounded object-cover flex-shrink-0" />
-        <span className="font-semibold" style={{ color: '#e6edf3' }}>perceptr-bot</span>
+        <img src="/logo.webp" alt="Zeroflake" className="w-5 h-5 rounded object-cover flex-shrink-0" />
+        <span className="font-semibold" style={{ color: '#e6edf3' }}>zeroflake-bot</span>
         <span className="px-1.5 py-0.5 rounded-full text-[9px] font-semibold" style={{ border: '1px solid rgba(99,102,241,0.4)', color: '#818cf8' }}>bot</span>
         <span className="ml-auto" style={{ color: '#8b949e' }}>commented just now</span>
       </div>
@@ -184,7 +184,7 @@ const STEPS = [
   {
     number: '01',
     title: 'Reads what you\'re building',
-    body: 'Perceptr pulls your Jira ticket — the acceptance criteria, the edge cases, the done definition. It understands the intent behind the code, not just the code.',
+    body: 'Zeroflake pulls your Jira ticket — the acceptance criteria, the edge cases, the done definition. It understands the intent behind the code, not just the code.',
     visual: <JiraSnippet />,
   },
   {
@@ -196,7 +196,7 @@ const STEPS = [
   {
     number: '03',
     title: 'Commits tests. Catches bugs.',
-    body: 'Perceptr generates Playwright tests, runs them in an isolated container, and commits passing tests to your branch. Flaky tests get fixed. Real bugs get flagged.',
+    body: 'Zeroflake generates Playwright tests, runs them in an isolated container, and commits passing tests to your branch. Flaky tests get fixed. Real bugs get flagged.',
     visual: <PRCommentSnippet />,
   },
 ];
@@ -204,7 +204,7 @@ const STEPS = [
 const PIPELINE = [
   { label: 'git push',        active: false },
   { label: 'PR opens',        active: false },
-  { label: 'Perceptr runs',   active: true  },
+  { label: 'Zeroflake runs',   active: true  },
   { label: 'Tests committed', active: false },
   { label: 'Review & merge',  active: false },
 ];

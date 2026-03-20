@@ -3,7 +3,7 @@ import { useScrollAnimation } from '../hooks/useScrollAnimation';
 function BotAvatar() {
   return (
     <div className="w-8 h-8 rounded-lg flex items-center justify-center flex-shrink-0 overflow-hidden" style={{ background: '#161b22', border: '1px solid rgba(255,255,255,0.1)' }}>
-      <img src="/logo.jpg" alt="Perceptr" className="w-full h-full object-cover" />
+      <img src="/logo.webp" alt="Zeroflake" className="w-full h-full object-cover" />
     </div>
   );
 }
@@ -21,7 +21,7 @@ export default function DemoSection() {
             See it in action
           </span>
           <h2 className="mt-3 text-4xl sm:text-5xl font-black tracking-tight text-white">
-            This is what Perceptr adds to your PR.
+            This is what Zeroflake adds to your PR.
           </h2>
           <p className="mt-2 text-base text-slate-500">
             Every generated test is traceable. Every bug caught is documented. No black box.
@@ -56,7 +56,7 @@ export default function DemoSection() {
               <div className="flex items-center gap-3 mb-3">
                 <BotAvatar />
                 <div className="flex items-center gap-2">
-                  <span className="text-[13px] font-semibold" style={{ color: '#e6edf3' }}>perceptr-bot</span>
+                  <span className="text-[13px] font-semibold" style={{ color: '#e6edf3' }}>zeroflake-bot</span>
                   <span className="px-1.5 py-0.5 text-[11px] rounded-full font-medium" style={{ backgroundColor: 'rgba(0,217,126,0.15)', color: '#00D97E', border: '1px solid rgba(0,217,126,0.3)' }}>
                     bot
                   </span>
@@ -71,8 +71,8 @@ export default function DemoSection() {
                   className="flex items-center gap-2 px-4 py-2.5 border-b text-[13px]"
                   style={{ borderColor: '#21262d', backgroundColor: '#1c2128' }}
                 >
-                  <img src="/logo.jpg" alt="Perceptr" className="w-5 h-5 rounded object-cover" />
-                  <span className="font-semibold" style={{ color: '#e6edf3' }}>Perceptr QA Review</span>
+                  <img src="/logo.webp" alt="Zeroflake" className="w-5 h-5 rounded object-cover" />
+                  <span className="font-semibold" style={{ color: '#e6edf3' }}>Zeroflake QA Review</span>
                   <span style={{ color: '#8b949e' }}>·</span>
                   <span style={{ color: '#8b949e' }}>PR #312</span>
                 </div>
@@ -186,7 +186,7 @@ export default function DemoSection() {
           {/* Caption */}
           <p className="text-center text-sm mt-5" style={{ color: '#475569' }}>
             <span style={{ color: '#334155' }}>Without Jira context, AI-generated tests cover happy paths only.</span>{' '}
-            <span style={{ color: '#94a3b8' }}>With Perceptr, every acceptance criterion becomes a test case.</span>
+            <span style={{ color: '#94a3b8' }}>With Zeroflake, every acceptance criterion becomes a test case.</span>
           </p>
         </div>
 

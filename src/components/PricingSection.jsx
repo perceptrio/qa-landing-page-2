@@ -94,7 +94,7 @@ export default function PricingSection() {
             Predictable cost. Measurable outcome.
           </h2>
           <p className="mt-2 text-base text-slate-500 max-w-lg">
-            One Perceptr-caught bug pays for months of service.
+            One Zeroflake-caught bug pays for months of service.
           </p>
         </div>
 
@@ -234,7 +234,7 @@ export default function PricingSection() {
           style={{ border: '1px solid rgba(255,255,255,0.06)', background: '#0c0d10' }}
         >
           <p className="text-[10px] font-mono text-slate-600 mb-4 uppercase tracking-widest">
-            Why teams choose Perceptr over alternatives
+            Why teams choose Zeroflake over alternatives
           </p>
           <div className="grid sm:grid-cols-3 gap-4 text-sm">
             {[

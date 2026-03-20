@@ -62,7 +62,7 @@ function PRCommentSnippet() {
     <div className="rounded-lg overflow-hidden text-xs font-mono mt-5" style={{ border: '1px solid rgba(255,255,255,0.07)', background: '#0d1117' }}>
       <div className="flex items-center gap-2 px-3 py-2 border-b" style={{ borderColor: 'rgba(255,255,255,0.06)', background: '#161b22' }}>
         <div className="w-5 h-5 rounded-full flex items-center justify-center text-[9px] font-bold" style={{ background: 'rgba(99,102,241,0.2)', color: '#818cf8' }}>P</div>
-        <span className="text-slate-400 font-semibold">perceptr-bot</span>
+        <span className="text-slate-400 font-semibold">zeroflake-bot</span>
         <span className="text-slate-600 ml-auto">just now</span>
       </div>
       <div className="px-3 py-3 space-y-1.5">
@@ -89,7 +89,7 @@ const STEPS = [
   {
     number: '01',
     title: 'Reads what you\'re building',
-    body: 'Perceptr pulls your Jira ticket — the acceptance criteria, the edge cases, the done definition. It understands the intent behind the code, not just the code.',
+    body: 'Zeroflake pulls your Jira ticket — the acceptance criteria, the edge cases, the done definition. It understands the intent behind the code, not just the code.',
     visual: <JiraSnippet />,
   },
   {
@@ -101,12 +101,12 @@ const STEPS = [
   {
     number: '03',
     title: 'Commits tests. Catches bugs.',
-    body: 'Perceptr generates Playwright tests, runs them in an isolated container, and commits passing tests to your branch. Flaky tests get fixed. Real bugs get flagged.',
+    body: 'Zeroflake generates Playwright tests, runs them in an isolated container, and commits passing tests to your branch. Flaky tests get fixed. Real bugs get flagged.',
     visual: <PRCommentSnippet />,
   },
 ];
 
-const PIPELINE = ['git push', 'PR opens', 'Perceptr runs', 'Tests committed', 'Review & merge'];
+const PIPELINE = ['git push', 'PR opens', 'Zeroflake runs', 'Tests committed', 'Review & merge'];
 
 export default function HowItWorks() {
   const { ref, isVisible } = useScrollAnimation(0.1);
@@ -171,7 +171,7 @@ export default function HowItWorks() {
               <div key={i} className="flex items-center gap-2">
                 <div
                   className="px-3 py-1.5 rounded-md text-xs font-mono whitespace-nowrap"
-                  style={label === 'Perceptr runs'
+                  style={label === 'Zeroflake runs'
                     ? { background: 'rgba(99,102,241,0.12)', border: '1px solid rgba(99,102,241,0.3)', color: '#818cf8' }
                     : { background: 'rgba(255,255,255,0.03)', border: '1px solid rgba(255,255,255,0.07)', color: 'rgba(255,255,255,0.4)' }
                   }

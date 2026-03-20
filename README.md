@@ -1,6 +1,6 @@
-# Perceptr — Landing Page
+# Zeroflake — Landing Page
 
-Marketing landing page for [Perceptr](https://perceptr.io) — an AI QA engineer that lives inside your CI/CD pipeline. It reads Jira tickets, reviews PR diffs, and auto-generates Playwright E2E tests before anything hits main.
+Marketing landing page for [Zeroflake](https://zeroflake.io) — an AI QA engineer that lives inside your CI/CD pipeline. It reads Jira tickets, reviews PR diffs, and auto-generates Playwright E2E tests before anything hits main.
 
 ## Tech stack
 

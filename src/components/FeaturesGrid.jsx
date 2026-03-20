@@ -43,7 +43,7 @@ export default function FeaturesGrid() {
                 <h3 className="font-semibold text-white">Jira-Aware Intelligence</h3>
               </div>
               <p className="text-sm text-slate-500 leading-relaxed mb-5">
-                Perceptr doesn't just read your code — it reads your{' '}
+                Zeroflake doesn't just read your code — it reads your{' '}
                 <em className="text-slate-300 not-italic font-medium">intent</em>. Jira ticket context produces
                 measurably better tests than diff-only approaches. Every generated test understands{' '}
                 <em className="text-indigo-400 not-italic">why</em> the code changed.
@@ -84,7 +84,7 @@ export default function FeaturesGrid() {
               </IconBox>
               <h3 className="font-semibold text-white mb-2">Self-Healing Tests</h3>
               <p className="text-sm text-slate-500 leading-relaxed">
-                When your UI changes, Perceptr updates selectors automatically. Stop writing tests that break on every design iteration.
+                When your UI changes, Zeroflake updates selectors automatically. Stop writing tests that break on every design iteration.
               </p>
               <div className="mt-4 flex items-center gap-2 text-xs" style={{ color: '#22c55e' }}>
                 <div className="w-2 h-2 rounded-full bg-green-500" style={{ animation: 'pulse 2s infinite' }} />

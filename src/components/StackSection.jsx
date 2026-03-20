@@ -73,7 +73,7 @@ export default function StackSection() {
             Works with your stack
           </h2>
           <p className="text-slate-500 text-sm">
-            Perceptr integrates with the tools your team already uses.
+            Zeroflake integrates with the tools your team already uses.
           </p>
         </div>
 
