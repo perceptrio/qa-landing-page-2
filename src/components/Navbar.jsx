@@ -30,7 +30,7 @@ export default function Navbar() {
           {/* Logo */}
           <a href="/" className="flex items-center gap-2.5 group">
             <img
-              src="/logo.webp"
+              src="/logo.png"
               alt="Zeroflake"
               className="w-8 h-8 rounded-lg object-cover"
             />

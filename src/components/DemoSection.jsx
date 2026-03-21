@@ -3,7 +3,7 @@ import { useScrollAnimation } from '../hooks/useScrollAnimation';
 function BotAvatar() {
   return (
     <div className="w-8 h-8 rounded-lg flex items-center justify-center flex-shrink-0 overflow-hidden" style={{ background: '#161b22', border: '1px solid rgba(255,255,255,0.1)' }}>
-      <img src="/logo.webp" alt="Zeroflake" className="w-full h-full object-cover" />
+      <img src="/logo.png" alt="Zeroflake" className="w-full h-full object-cover" />
     </div>
   );
 }
@@ -71,7 +71,7 @@ export default function DemoSection() {
                   className="flex items-center gap-2 px-4 py-2.5 border-b text-[13px]"
                   style={{ borderColor: '#21262d', backgroundColor: '#1c2128' }}
                 >
-                  <img src="/logo.webp" alt="Zeroflake" className="w-5 h-5 rounded object-cover" />
+                  <img src="/logo.png" alt="Zeroflake" className="w-5 h-5 rounded object-cover" />
                   <span className="font-semibold" style={{ color: '#e6edf3' }}>Zeroflake QA Review</span>
                   <span style={{ color: '#8b949e' }}>·</span>
                   <span style={{ color: '#8b949e' }}>PR #312</span>

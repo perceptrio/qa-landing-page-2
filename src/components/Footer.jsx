@@ -306,7 +306,7 @@ export default function Footer() {
             <div className="flex items-center gap-3">
               <a href="/" className="flex items-center gap-2 shrink-0">
                 <img
-                  src="/logo.webp"
+                  src="/logo.png"
                   alt="Zeroflake"
                   className="w-6 h-6 rounded-md object-cover"
                 />
