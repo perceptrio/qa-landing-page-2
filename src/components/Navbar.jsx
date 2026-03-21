@@ -30,13 +30,10 @@ export default function Navbar() {
           {/* Logo */}
           <a href="/" className="flex items-center gap-2.5 group">
             <img
-              src="/logo.png"
+              src="/logo.svg"
               alt="Zeroflake"
-              className="w-8 h-8 rounded-lg object-cover"
+              className="w-36 rounded-lg object-cover"
             />
-            <span className="text-white font-semibold text-lg tracking-tight group-hover:text-indigo-300 transition-colors">
-              Zeroflake
-            </span>
           </a>
 
           {/* Desktop Right */}

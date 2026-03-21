@@ -306,11 +306,10 @@ export default function Footer() {
             <div className="flex items-center gap-3">
               <a href="/" className="flex items-center gap-2 shrink-0">
                 <img
-                  src="/logo.png"
+                  src="/logo.svg"
                   alt="Zeroflake"
-                  className="w-6 h-6 rounded-md object-cover"
+                  className="w-36 rounded-md object-cover"
                 />
-                <span className="text-white font-semibold text-sm tracking-tight">Zeroflake</span>
               </a>
               <span className="text-slate-800 text-xs">·</span>
               <p className="text-slate-600 text-xs font-mono leading-none">
