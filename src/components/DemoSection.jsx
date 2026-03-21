@@ -1,9 +1,9 @@
 import { useScrollAnimation } from '../hooks/useScrollAnimation';
 
-function BotAvatar() {
+function BotAvatar({ size = 'w-7 h-7' }) {
   return (
-    <div className="w-8 h-8 rounded-lg flex items-center justify-center flex-shrink-0 overflow-hidden" style={{ background: '#161b22', border: '1px solid rgba(255,255,255,0.1)' }}>
-      <img src="/logo.png" alt="Zeroflake" className="w-full h-full object-cover" />
+    <div className={`${size} rounded-lg flex items-center justify-center flex-shrink-0 overflow-hidden`} style={{ background: '#161b22', border: '1px solid rgba(255,255,255,0.1)' }}>
+      <img src="/bot.svg" alt="Zeroflake" className="w-full h-full object-cover" />
     </div>
   );
 }
@@ -54,7 +54,7 @@ export default function DemoSection() {
             <div className="p-4">
               {/* Comment header */}
               <div className="flex items-center gap-3 mb-3">
-                <BotAvatar />
+                <BotAvatar size="w-6 h-6" />
                 <div className="flex items-center gap-2">
                   <span className="text-[13px] font-semibold" style={{ color: '#e6edf3' }}>zeroflake-bot</span>
                   <span className="px-1.5 py-0.5 text-[11px] rounded-full font-medium" style={{ backgroundColor: 'rgba(0,217,126,0.15)', color: '#00D97E', border: '1px solid rgba(0,217,126,0.3)' }}>
@@ -68,10 +68,10 @@ export default function DemoSection() {
               <div className="rounded-lg overflow-hidden" style={{ border: '1px solid #30363d', backgroundColor: '#161b22' }}>
                 {/* Inner header */}
                 <div
-                  className="flex items-center gap-2 px-4 py-2.5 border-b text-[13px]"
+                  className="flex items-center gap-2 px-4 py-2.5 text-[13px]"
                   style={{ borderColor: '#21262d', backgroundColor: '#1c2128' }}
                 >
-                  <img src="/logo.png" alt="Zeroflake" className="w-5 h-5 rounded object-cover" />
+                  <BotAvatar size="w-6 h-6" />
                   <span className="font-semibold" style={{ color: '#e6edf3' }}>Zeroflake QA Review</span>
                   <span style={{ color: '#8b949e' }}>·</span>
                   <span style={{ color: '#8b949e' }}>PR #312</span>
