@@ -38,3 +38,4 @@ Output goes to `dist/`.
 9. **Pricing** — Free / Pro / Scale with annual toggle
 10. **CTA** — Email capture with waitlist
 11. **Footer** — Status indicator, legal modals (Privacy, Terms, Cookies), social links
+testing
